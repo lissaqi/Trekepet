@@ -1,0 +1,31 @@
+# robots.txt for the "Trekepet" web application.
+# The project is deployed in the /trekepet/ subdirectory, so both
+# root-relative and prefixed paths are listed below.
+
+User-agent: *
+Allow: /
+
+# Service and private sections (deployment at the domain root)
+Disallow: /modules/
+Disallow: /api/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /docs/
+Disallow: /logout.php
+Disallow: /login.php
+Disallow: /register.php
+
+# The same paths for local deployment under /trekepet/
+Disallow: /trekepet/modules/
+Disallow: /trekepet/api/
+Disallow: /trekepet/config/
+Disallow: /trekepet/includes/
+Disallow: /trekepet/database/
+Disallow: /trekepet/docs/
+Disallow: /trekepet/logout.php
+Disallow: /trekepet/login.php
+Disallow: /trekepet/register.php
+
+# Sitemap. Replace the domain and path with the real ones on deployment.
+Sitemap: http://localhost/trekepet/sitemap.php
